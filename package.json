@@ -1,0 +1,12 @@
+{
+  "name": "venti",
+  "version": "1.0.0",
+  "description": "卡通桌宠 - Venti",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^28.3.0"
+  }
+}
